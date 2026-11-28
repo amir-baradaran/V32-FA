@@ -1,0 +1,18 @@
+{
+  "project": "Persian V32-FA ASR",
+  "recommended_model": "Whisper-medium",
+  "base_model": "openai/whisper-medium",
+  "selected_experiment": "experiment_02_lora",
+  "selected_strategy": "lora",
+  "selected_strategy_description": "LoRA",
+  "checkpoint_type": "PEFT LoRA Adapter",
+  "checkpoint_path": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model",
+  "adapter_weights_path": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model/adapter_model.safetensors",
+  "adapter_config_path": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model/adapter_config.json",
+  "required_base_model": "openai/whisper-medium",
+  "development_cv_winner": "Whisper-medium",
+  "independent_test_winner": "Whisper-medium",
+  "cv_test_agreement": true,
+  "selection_basis": "Development GroupKFold results, evaluated using the common Medium Cell 13 metric implementation.",
+  "loading_note": "For LoRA, load the specified base Whisper model and then attach the saved PEFT adapter. The adapter alone is not a standalone ASR model."
+}

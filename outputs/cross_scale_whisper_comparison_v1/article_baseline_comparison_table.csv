@@ -1,0 +1,5 @@
+﻿Model,Configuration,DER (%),Group Accuracy (%),Exact Numeric Accuracy (%),CER (%),WER (%)
+Whisper-medium,Pretrained Baseline,92.06%,0.00%,0.00%,431.59%,631.96%
+Whisper-medium,Selected Fine-Tuned Model,6.01%,70.21%,14.29%,7.04%,28.87%
+Whisper-large-v3,Pretrained Baseline,88.84%,0.00%,0.00%,242.96%,385.57%
+Whisper-large-v3,Selected Fine-Tuned Model,8.58%,60.64%,14.29%,10.65%,38.14%

@@ -1,0 +1,219 @@
+{
+  "title": "Cross-Scale Evaluation of Whisper Models for Persian V32-FA Speech Recognition",
+  "dataset": {
+    "samples": 315,
+    "recordings": 10,
+    "independent_groups": 7,
+    "labelled_audio_minutes": null,
+    "development_samples": 294,
+    "test_samples": 21,
+    "test_group_id": "2026-03-15"
+  },
+  "evaluation_protocol": {
+    "reference_implementation": "Whisper-medium Cell 13",
+    "normalization": "internal Persian/Arabic digit normalization",
+    "metric_scale": "Percentage (0-100)",
+    "DER": "Sum of per-sample digit edit distances divided by the total number of reference digits.",
+    "aligned_number_group_accuracy": "Total exact aligned number groups divided by the sum of max(reference groups, prediction groups) over all samples.",
+    "exact_numeric_sequence_accuracy": "Percentage of samples with exactly matching digit streams.",
+    "WER": "100 multiplied by jiwer.wer.",
+    "CER": "100 multiplied by jiwer.cer."
+  },
+  "test_validation": {
+    "test_samples": 21,
+    "same_test_sample_ids": true,
+    "same_reference_transcripts": true,
+    "same_test_group": "2026-03-15",
+    "same_CV_fold_assignments": true,
+    "same_CV_validation_sample_ids": true
+  },
+  "selected_models": {
+    "Whisper-medium": {
+      "base_model": "openai/whisper-medium",
+      "selected_experiment": "experiment_02_lora",
+      "selected_strategy": "LoRA",
+      "group_cv_metrics": {
+        "folds_completed": 3,
+        "WER_percent_mean": 53.37301189521518,
+        "WER_percent_std": 34.470365445621766,
+        "CER_percent_mean": 16.580226951173895,
+        "CER_percent_std": 11.168345778263236,
+        "DER_percent_mean": 10.026880813828058,
+        "DER_percent_std": 3.7635158292717334,
+        "aligned_number_group_accuracy_percent_mean": 47.59635144769114,
+        "aligned_number_group_accuracy_percent_std": 33.99993417399567,
+        "exact_numeric_sequence_accuracy_percent_mean": 19.204789062816,
+        "exact_numeric_sequence_accuracy_percent_std": 14.22867759105447
+      },
+      "test_metrics": {
+        "WER_percent": 28.865979381443296,
+        "CER_percent": 7.039711191335741,
+        "DER_percent": 6.008583690987124,
+        "aligned_number_group_accuracy_percent": 70.2127659574468,
+        "exact_numeric_sequence_accuracy_percent": 14.285714285714286,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 28,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 94,
+        "exact_aligned_groups": 66
+      },
+      "baseline_test_metrics": {
+        "WER_percent": 631.9587628865979,
+        "CER_percent": 431.5884476534296,
+        "DER_percent": 92.06008583690988,
+        "aligned_number_group_accuracy_percent": 0.0,
+        "exact_numeric_sequence_accuracy_percent": 0.0,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 429,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 131,
+        "exact_aligned_groups": 0
+      },
+      "checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model"
+    },
+    "Whisper-large-v3": {
+      "base_model": "openai/whisper-large-v3",
+      "selected_experiment": "experiment_02_lora",
+      "selected_strategy": "LoRA",
+      "group_cv_metrics": {
+        "folds_completed": 3,
+        "WER_percent_mean": 58.89879460705694,
+        "WER_percent_std": 39.12730903727538,
+        "CER_percent_mean": 18.23101669232343,
+        "CER_percent_std": 12.807406231490083,
+        "DER_percent_mean": 10.699200223354678,
+        "DER_percent_std": 3.714121358649531,
+        "aligned_number_group_accuracy_percent_mean": 45.555465318183856,
+        "aligned_number_group_accuracy_percent_std": 34.92759367915867,
+        "exact_numeric_sequence_accuracy_percent_mean": 18.051823730746193,
+        "exact_numeric_sequence_accuracy_percent_std": 11.433984299296606
+      },
+      "test_metrics": {
+        "WER_percent": 38.144329896907216,
+        "CER_percent": 10.649819494584838,
+        "DER_percent": 8.583690987124463,
+        "aligned_number_group_accuracy_percent": 60.638297872340424,
+        "exact_numeric_sequence_accuracy_percent": 14.285714285714286,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 40,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 94,
+        "exact_aligned_groups": 57
+      },
+      "baseline_test_metrics": {
+        "WER_percent": 385.5670103092784,
+        "CER_percent": 242.96028880866425,
+        "DER_percent": 88.8412017167382,
+        "aligned_number_group_accuracy_percent": 0.0,
+        "exact_numeric_sequence_accuracy_percent": 0.0,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 414,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 165,
+        "exact_aligned_groups": 0
+      },
+      "checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_large_v3_groupcv_v3/final/model"
+    }
+  },
+  "metric_wise_comparison": [
+    {
+      "metric": "DER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 10.026880813828058,
+      "medium_CV_std_percent": 3.7635158292717334,
+      "large_CV_mean_percent": 10.699200223354678,
+      "large_CV_std_percent": 3.714121358649531,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 6.008583690987124,
+      "large_Test_percent": 8.583690987124463,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Aligned Number Group Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 47.59635144769114,
+      "medium_CV_std_percent": 33.99993417399567,
+      "large_CV_mean_percent": 45.555465318183856,
+      "large_CV_std_percent": 34.92759367915867,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 70.2127659574468,
+      "large_Test_percent": 60.638297872340424,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Exact Numeric Sequence Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 19.204789062816,
+      "medium_CV_std_percent": 14.22867759105447,
+      "large_CV_mean_percent": 18.051823730746193,
+      "large_CV_std_percent": 11.433984299296606,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 14.285714285714286,
+      "large_Test_percent": 14.285714285714286,
+      "Test_winner": "Tie"
+    },
+    {
+      "metric": "CER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 16.580226951173895,
+      "medium_CV_std_percent": 11.168345778263236,
+      "large_CV_mean_percent": 18.23101669232343,
+      "large_CV_std_percent": 12.807406231490083,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 7.039711191335741,
+      "large_Test_percent": 10.649819494584838,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "WER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 53.37301189521518,
+      "medium_CV_std_percent": 34.470365445621766,
+      "large_CV_mean_percent": 58.89879460705694,
+      "large_CV_std_percent": 39.12730903727538,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 28.865979381443296,
+      "large_Test_percent": 38.144329896907216,
+      "Test_winner": "Whisper-medium"
+    }
+  ],
+  "winner_counts": {
+    "CV": {
+      "Whisper-medium": 5,
+      "Whisper-large-v3": 0,
+      "ties": 0
+    },
+    "Test": {
+      "Whisper-medium": 4,
+      "Whisper-large-v3": 0,
+      "ties": 1
+    }
+  },
+  "final_model_selection": {
+    "development_cv_winner": "Whisper-medium",
+    "independent_test_winner": "Whisper-medium",
+    "cv_test_agreement": true,
+    "recommended_model": "Whisper-medium",
+    "recommended_strategy": "LoRA",
+    "recommended_checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model"
+  },
+  "all_strategy_results_file": "article_all_strategy_results.csv",
+  "hardware_limitation": {
+    "model": "Whisper-large-v3",
+    "strategy": "Full Fine-Tuning",
+    "status": "not_evaluated_due_to_hardware_limit",
+    "gpu_total_memory_GiB": 14.56,
+    "gpu_free_memory_at_failure_MiB": 3.81,
+    "pytorch_allocated_memory_GiB": 13.94,
+    "attempted_additional_allocation_MiB": 14.0,
+    "error": "CUDA OutOfMemoryError during Fold 1",
+    "performance_metrics": null,
+    "interpretation": "The experiment could not complete its first fold due to GPU memory exhaustion. It is not a low-performance result."
+  },
+  "article_results_narrative": "\n## Cross-Scale Evaluation of Whisper Models\n\nTwo model families, Whisper-medium and Whisper-large-v3, were\nevaluated for Persian V32-FA automatic speech recognition.\nFor both model families, the selected transfer-learning\nconfiguration was LoRA and LoRA,\nrespectively.\n\nThe experiments used the same held-out test group and identical\ntest samples and reference transcripts. Furthermore, the saved\nvalidation predictions from corresponding GroupKFold folds were\nre-evaluated using a common metric implementation based on the\nWhisper-medium evaluation protocol. This ensured consistent\ncalculation of WER, CER, Digit Error Rate (DER), aligned number\ngroup accuracy, and exact numeric sequence accuracy.\n\n### Cross-Validation Results\n\nWhisper-medium achieved a mean DER of\n10.03 ±\n3.76% across\n3 folds, whereas Whisper-large-v3\nachieved 10.70 ±\n3.71%.\n\nThe mean aligned number group accuracy was\n47.60%\nfor Whisper-medium and\n45.56%\nfor Whisper-large-v3.\n\nThe exact numeric sequence accuracy, CER, and WER are reported\nin the accompanying cross-scale comparison table.\n\n### Independent Test Results\n\nOn the held-out test group containing 21\nsamples, Whisper-medium achieved a DER of\n6.01%, compared with\n8.58% for Whisper-large-v3.\n\nThe corresponding aligned number group accuracies were\n70.21%\nand 60.64%,\nrespectively.\n\nThe exact numeric sequence accuracy, CER, and WER are also\nreported in the final comparison table.\n\n### Baseline Comparison\n\nRelative to their respective pretrained baselines, the selected\nfine-tuned Whisper-medium and Whisper-large-v3 configurations\nachieved DER reductions of 93.47%\nand 90.34%, respectively.\n\n### Model Selection\n\nThe recommended model was selected using the predefined\nDevelopment GroupKFold metric priority. DER was treated as the\nprimary criterion, followed by aligned number group accuracy,\nexact numeric sequence accuracy, CER, and WER.\n\nThe selected configuration for subsequent V32-FA data collection\nis **Whisper-medium**, using **LoRA**.\n\nThe independent test comparison is reported separately and was\nnot used to select the recommended configuration.\n\n### Hardware Limitation\n\nFull Fine-Tuning of Whisper-large-v3 was attempted but could not\ncomplete its first cross-validation fold because of CUDA\nout-of-memory errors on a GPU with 14.56 GiB of total memory.\nConsequently, this configuration was classified as not evaluated\nand excluded from the performance ranking. No performance\nmetrics are attributed to this unsuccessful experiment.\n\nFull Fine-Tuning results for Whisper-medium are retained because\nits three cross-validation folds were completed successfully.\n",
+  "interpretation": "The recommended configuration is the best-performing tested model under the predefined development evaluation protocol. Its performance on future real-world recordings should be monitored because future acoustic conditions may differ from the current dataset."
+}

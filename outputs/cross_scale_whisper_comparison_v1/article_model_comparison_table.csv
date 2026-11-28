@@ -1,0 +1,3 @@
+﻿Model,Selected strategy,CV DER (%),CV Group Accuracy (%),CV Exact Accuracy (%),CV CER (%),CV WER (%),Test DER (%),Test Group Accuracy (%),Test Exact Accuracy (%),Test CER (%),Test WER (%)
+Whisper-medium,LoRA,10.03 ± 3.76,47.60 ± 34.00,19.20 ± 14.23,16.58 ± 11.17,53.37 ± 34.47,6.01%,70.21%,14.29%,7.04%,28.87%
+Whisper-large-v3,LoRA,10.70 ± 3.71,45.56 ± 34.93,18.05 ± 11.43,18.23 ± 12.81,58.90 ± 39.13,8.58%,60.64%,14.29%,10.65%,38.14%

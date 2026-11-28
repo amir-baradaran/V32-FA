@@ -1,0 +1,5 @@
+﻿model,model_type,DER_percent,aligned_number_group_accuracy_percent,exact_numeric_sequence_accuracy_percent,CER_percent,WER_percent,test_samples
+Whisper-medium,Pretrained Baseline,92.06008583690988,0.0,0.0,431.5884476534296,631.9587628865979,21
+Whisper-medium,Selected Fine-Tuned Model,6.008583690987124,70.2127659574468,14.285714285714286,7.039711191335741,28.865979381443296,21
+Whisper-large-v3,Pretrained Baseline,88.8412017167382,0.0,0.0,242.96028880866425,385.5670103092784,21
+Whisper-large-v3,Selected Fine-Tuned Model,8.583690987124463,60.638297872340424,14.285714285714286,10.649819494584838,38.144329896907216,21

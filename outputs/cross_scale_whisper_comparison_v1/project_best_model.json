@@ -1,0 +1,82 @@
+{
+  "recommended_model": "Whisper-medium",
+  "selected_strategy": "LoRA",
+  "checkpoint_path": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model",
+  "CV_winner": "Whisper-medium",
+  "Test_winner": "Whisper-medium",
+  "CV_Test_agreement": true,
+  "metric_wise_comparison": [
+    {
+      "metric": "DER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 10.026880813828058,
+      "medium_CV_std_percent": 3.7635158292717334,
+      "large_CV_mean_percent": 10.699200223354678,
+      "large_CV_std_percent": 3.714121358649531,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 6.008583690987124,
+      "large_Test_percent": 8.583690987124463,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Aligned Number Group Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 47.59635144769114,
+      "medium_CV_std_percent": 33.99993417399567,
+      "large_CV_mean_percent": 45.555465318183856,
+      "large_CV_std_percent": 34.92759367915867,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 70.2127659574468,
+      "large_Test_percent": 60.638297872340424,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Exact Numeric Sequence Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 19.204789062816,
+      "medium_CV_std_percent": 14.22867759105447,
+      "large_CV_mean_percent": 18.051823730746193,
+      "large_CV_std_percent": 11.433984299296606,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 14.285714285714286,
+      "large_Test_percent": 14.285714285714286,
+      "Test_winner": "Tie"
+    },
+    {
+      "metric": "CER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 16.580226951173895,
+      "medium_CV_std_percent": 11.168345778263236,
+      "large_CV_mean_percent": 18.23101669232343,
+      "large_CV_std_percent": 12.807406231490083,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 7.039711191335741,
+      "large_Test_percent": 10.649819494584838,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "WER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 53.37301189521518,
+      "medium_CV_std_percent": 34.470365445621766,
+      "large_CV_mean_percent": 58.89879460705694,
+      "large_CV_std_percent": 39.12730903727538,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 28.865979381443296,
+      "large_Test_percent": 38.144329896907216,
+      "Test_winner": "Whisper-medium"
+    }
+  ],
+  "hardware_limitation": {
+    "model": "Whisper-large-v3",
+    "strategy": "Full Fine-Tuning",
+    "status": "not_evaluated_due_to_hardware_limit",
+    "gpu_total_memory_GiB": 14.56,
+    "gpu_free_memory_at_failure_MiB": 3.81,
+    "pytorch_allocated_memory_GiB": 13.94,
+    "attempted_additional_allocation_MiB": 14.0,
+    "error": "CUDA OutOfMemoryError during Fold 1",
+    "performance_metrics": null,
+    "interpretation": "The experiment could not complete its first fold due to GPU memory exhaustion. It is not a low-performance result."
+  }
+}

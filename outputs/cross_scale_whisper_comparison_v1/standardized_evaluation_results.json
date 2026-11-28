@@ -1,0 +1,224 @@
+{
+  "project": "Persian V32-FA ASR",
+  "evaluation_timestamp": "2026-11-15T10:51:05",
+  "metric_protocol": {
+    "reference_implementation": "Whisper-medium Cell 13",
+    "normalization": "internal Persian/Arabic digit normalization",
+    "metric_scale": "Percentage (0-100)",
+    "DER": "Sum of per-sample digit edit distances divided by the total number of reference digits.",
+    "aligned_number_group_accuracy": "Total exact aligned number groups divided by the sum of max(reference groups, prediction groups) over all samples.",
+    "exact_numeric_sequence_accuracy": "Percentage of samples with exactly matching digit streams.",
+    "WER": "100 multiplied by jiwer.wer.",
+    "CER": "100 multiplied by jiwer.cer."
+  },
+  "dataset": {
+    "samples": 315,
+    "recordings": 10,
+    "independent_groups": 7,
+    "labelled_audio_minutes": null,
+    "development_samples": 294,
+    "test_samples": 21,
+    "test_group_id": "2026-03-15"
+  },
+  "test_validation": {
+    "test_samples": 21,
+    "same_test_sample_ids": true,
+    "same_reference_transcripts": true,
+    "same_test_group": "2026-03-15",
+    "same_CV_fold_assignments": true,
+    "same_CV_validation_sample_ids": true
+  },
+  "models": {
+    "Whisper-medium": {
+      "base_model": "openai/whisper-medium",
+      "experiment": "experiment_02_lora",
+      "strategy": "LoRA",
+      "checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model",
+      "group_cv": {
+        "folds_completed": 3,
+        "WER_percent_mean": 53.37301189521518,
+        "WER_percent_std": 34.470365445621766,
+        "CER_percent_mean": 16.580226951173895,
+        "CER_percent_std": 11.168345778263236,
+        "DER_percent_mean": 10.026880813828058,
+        "DER_percent_std": 3.7635158292717334,
+        "aligned_number_group_accuracy_percent_mean": 47.59635144769114,
+        "aligned_number_group_accuracy_percent_std": 33.99993417399567,
+        "exact_numeric_sequence_accuracy_percent_mean": 19.204789062816,
+        "exact_numeric_sequence_accuracy_percent_std": 14.22867759105447
+      },
+      "test": {
+        "WER_percent": 28.865979381443296,
+        "CER_percent": 7.039711191335741,
+        "DER_percent": 6.008583690987124,
+        "aligned_number_group_accuracy_percent": 70.2127659574468,
+        "exact_numeric_sequence_accuracy_percent": 14.285714285714286,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 28,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 94,
+        "exact_aligned_groups": 66
+      },
+      "baseline_test": {
+        "WER_percent": 631.9587628865979,
+        "CER_percent": 431.5884476534296,
+        "DER_percent": 92.06008583690988,
+        "aligned_number_group_accuracy_percent": 0.0,
+        "exact_numeric_sequence_accuracy_percent": 0.0,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 429,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 131,
+        "exact_aligned_groups": 0
+      }
+    },
+    "Whisper-large-v3": {
+      "base_model": "openai/whisper-large-v3",
+      "experiment": "experiment_02_lora",
+      "strategy": "LoRA",
+      "checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_large_v3_groupcv_v3/final/model",
+      "group_cv": {
+        "folds_completed": 3,
+        "WER_percent_mean": 58.89879460705694,
+        "WER_percent_std": 39.12730903727538,
+        "CER_percent_mean": 18.23101669232343,
+        "CER_percent_std": 12.807406231490083,
+        "DER_percent_mean": 10.699200223354678,
+        "DER_percent_std": 3.714121358649531,
+        "aligned_number_group_accuracy_percent_mean": 45.555465318183856,
+        "aligned_number_group_accuracy_percent_std": 34.92759367915867,
+        "exact_numeric_sequence_accuracy_percent_mean": 18.051823730746193,
+        "exact_numeric_sequence_accuracy_percent_std": 11.433984299296606
+      },
+      "test": {
+        "WER_percent": 38.144329896907216,
+        "CER_percent": 10.649819494584838,
+        "DER_percent": 8.583690987124463,
+        "aligned_number_group_accuracy_percent": 60.638297872340424,
+        "exact_numeric_sequence_accuracy_percent": 14.285714285714286,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 40,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 94,
+        "exact_aligned_groups": 57
+      },
+      "baseline_test": {
+        "WER_percent": 385.5670103092784,
+        "CER_percent": 242.96028880866425,
+        "DER_percent": 88.8412017167382,
+        "aligned_number_group_accuracy_percent": 0.0,
+        "exact_numeric_sequence_accuracy_percent": 0.0,
+        "num_samples": 21,
+        "reference_digit_count": 466,
+        "digit_edit_distance": 414,
+        "reference_number_group_count": 94,
+        "reference_group_slots": 165,
+        "exact_aligned_groups": 0
+      }
+    }
+  },
+  "metric_winners": [
+    {
+      "metric": "DER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 10.026880813828058,
+      "medium_CV_std_percent": 3.7635158292717334,
+      "large_CV_mean_percent": 10.699200223354678,
+      "large_CV_std_percent": 3.714121358649531,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 6.008583690987124,
+      "large_Test_percent": 8.583690987124463,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Aligned Number Group Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 47.59635144769114,
+      "medium_CV_std_percent": 33.99993417399567,
+      "large_CV_mean_percent": 45.555465318183856,
+      "large_CV_std_percent": 34.92759367915867,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 70.2127659574468,
+      "large_Test_percent": 60.638297872340424,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "Exact Numeric Sequence Accuracy",
+      "optimization_direction": "higher",
+      "medium_CV_mean_percent": 19.204789062816,
+      "medium_CV_std_percent": 14.22867759105447,
+      "large_CV_mean_percent": 18.051823730746193,
+      "large_CV_std_percent": 11.433984299296606,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 14.285714285714286,
+      "large_Test_percent": 14.285714285714286,
+      "Test_winner": "Tie"
+    },
+    {
+      "metric": "CER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 16.580226951173895,
+      "medium_CV_std_percent": 11.168345778263236,
+      "large_CV_mean_percent": 18.23101669232343,
+      "large_CV_std_percent": 12.807406231490083,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 7.039711191335741,
+      "large_Test_percent": 10.649819494584838,
+      "Test_winner": "Whisper-medium"
+    },
+    {
+      "metric": "WER",
+      "optimization_direction": "lower",
+      "medium_CV_mean_percent": 53.37301189521518,
+      "medium_CV_std_percent": 34.470365445621766,
+      "large_CV_mean_percent": 58.89879460705694,
+      "large_CV_std_percent": 39.12730903727538,
+      "CV_winner": "Whisper-medium",
+      "medium_Test_percent": 28.865979381443296,
+      "large_Test_percent": 38.144329896907216,
+      "Test_winner": "Whisper-medium"
+    }
+  ],
+  "winner_counts": {
+    "CV": {
+      "Whisper-medium": 5,
+      "Whisper-large-v3": 0,
+      "ties": 0
+    },
+    "Test": {
+      "Whisper-medium": 4,
+      "Whisper-large-v3": 0,
+      "ties": 1
+    }
+  },
+  "final_selection": {
+    "CV_winner": "Whisper-medium",
+    "independent_test_winner": "Whisper-medium",
+    "CV_Test_agreement": true,
+    "recommended_model_for_phase_2": "Whisper-medium",
+    "recommended_strategy": "LoRA",
+    "deployment_checkpoint": "/content/drive/MyDrive/Colab Notebooks/V32_FA_Project/outputs/whisper_medium_groupcv_v3/final_selected_model/model",
+    "selection_priority": [
+      "DER (lower is better)",
+      "Aligned Number Group Accuracy (higher is better)",
+      "Exact Numeric Sequence Accuracy (higher is better)",
+      "CER (lower is better)",
+      "WER (lower is better)"
+    ]
+  },
+  "hardware_limitation": {
+    "model": "Whisper-large-v3",
+    "strategy": "Full Fine-Tuning",
+    "status": "not_evaluated_due_to_hardware_limit",
+    "gpu_total_memory_GiB": 14.56,
+    "gpu_free_memory_at_failure_MiB": 3.81,
+    "pytorch_allocated_memory_GiB": 13.94,
+    "attempted_additional_allocation_MiB": 14.0,
+    "error": "CUDA OutOfMemoryError during Fold 1",
+    "performance_metrics": null,
+    "interpretation": "The experiment could not complete its first fold due to GPU memory exhaustion. It is not a low-performance result."
+  }
+}
