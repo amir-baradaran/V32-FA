@@ -1,0 +1,27 @@
+{
+  "selected_experiment": "experiment_02_lora",
+  "selected_summary": {
+    "experiment": "experiment_02_lora",
+    "DER_mean": 0.10337384547554629,
+    "DER_std": 0.03382274544172238,
+    "aligned_number_group_accuracy_mean": 0.4576160605541142,
+    "aligned_number_group_accuracy_std": 0.3478873812059904,
+    "exact_numeric_sequence_accuracy_mean": 0.18051823730746194,
+    "exact_numeric_sequence_accuracy_std": 0.11433984299296605,
+    "WER_mean": 0.5889879460705694,
+    "WER_std": 0.39127309037275376,
+    "CER_mean": 0.1823101669232343,
+    "CER_std": 0.12807406231490082,
+    "loss_mean": 0.8292812598185906,
+    "loss_std": 0.5149857685749436,
+    "best_epoch_mean": 3.3333333333333335,
+    "best_epoch_std": 0.5773502691896258,
+    "median_best_epoch": 3
+  },
+  "selection_priority": [
+    "DER_mean ascending",
+    "aligned_number_group_accuracy_mean descending",
+    "exact_numeric_sequence_accuracy_mean descending",
+    "CER_mean ascending"
+  ]
+}

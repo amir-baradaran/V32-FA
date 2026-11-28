@@ -1,0 +1,15 @@
+{
+  "experiment": "experiment_01_frozen_encoder",
+  "strategy": "frozen_encoder",
+  "learning_rate": 1e-05,
+  "fold": 3,
+  "parameter_statistics": {
+    "total_parameters": 1543490560,
+    "trainable_parameters": 906521600,
+    "trainable_percent": 58.73191734972451
+  },
+  "epochs_completed": 4,
+  "max_epochs": 10,
+  "patience": 3,
+  "model_name": "openai/whisper-large-v3"
+}

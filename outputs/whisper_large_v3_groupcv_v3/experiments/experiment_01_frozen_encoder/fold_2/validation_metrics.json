@@ -1,0 +1,12 @@
+{
+  "best_epoch": 1,
+  "WER": 1.703448275862069,
+  "CER": 1.2424789410348978,
+  "DER": 1.194583036350677,
+  "aligned_number_group_accuracy": 0.3560684947356242,
+  "exact_numeric_sequence_accuracy": 0.04477611940298507,
+  "reference_digit_count": 1403,
+  "digit_edit_distance": 1676,
+  "n_samples": 67,
+  "loss": 1.1208681170620136
+}

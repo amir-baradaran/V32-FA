@@ -1,0 +1,11 @@
+{
+  "WER": 4.86896551724138,
+  "CER": 2.8110709987966307,
+  "DER": 0.6557377049180327,
+  "aligned_number_group_accuracy": 0.0,
+  "exact_numeric_sequence_accuracy": 0.014925373134328358,
+  "reference_digit_count": 1403,
+  "digit_edit_distance": 920,
+  "n_samples": 67,
+  "loss": 3.584994522493277
+}

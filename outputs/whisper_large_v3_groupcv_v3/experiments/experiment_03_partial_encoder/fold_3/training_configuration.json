@@ -1,0 +1,15 @@
+{
+  "experiment": "experiment_03_partial_encoder",
+  "strategy": "partial_encoder",
+  "learning_rate": 8e-06,
+  "fold": 3,
+  "parameter_statistics": {
+    "total_parameters": 1543490560,
+    "trainable_parameters": 985228800,
+    "trainable_percent": 63.83121643452099
+  },
+  "epochs_completed": 5,
+  "max_epochs": 10,
+  "patience": 3,
+  "model_name": "openai/whisper-large-v3"
+}

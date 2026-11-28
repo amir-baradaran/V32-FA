@@ -1,0 +1,15 @@
+{
+  "experiment": "experiment_02_lora",
+  "strategy": "lora",
+  "learning_rate": 5e-05,
+  "fold": 3,
+  "parameter_statistics": {
+    "total_parameters": 1551354880,
+    "trainable_parameters": 7864320,
+    "trainable_percent": 0.5069323661134195
+  },
+  "epochs_completed": 6,
+  "max_epochs": 10,
+  "patience": 3,
+  "model_name": "openai/whisper-large-v3"
+}
