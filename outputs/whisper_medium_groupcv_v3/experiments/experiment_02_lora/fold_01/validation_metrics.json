@@ -1,0 +1,34 @@
+{
+  "wer": 93.1686046511628,
+  "cer": 29.41624365482233,
+  "digit_error_rate": 14.034040011943864,
+  "aligned_number_group_accuracy": 8.41654778887304,
+  "exact_number_sequence_accuracy": 4.878048780487805,
+  "num_samples": 164,
+  "reference_digit_count": 3349,
+  "reference_number_group_count": 676,
+  "loss": 1.462130421000283,
+  "split": "cv_fold_1",
+  "experiment": "experiment_02_lora",
+  "title": "LoRA on Encoder/Decoder Attention",
+  "strategy": "lora",
+  "fold": 1,
+  "best_epoch": 4,
+  "total_parameters": 768576512,
+  "trainable_parameters": 4718592,
+  "trainable_percent": 0.6139391363549762,
+  "model_name": "openai/whisper-medium",
+  "train_samples_original": 130,
+  "train_rows_with_augmentation": 260,
+  "validation_samples": 164,
+  "train_groups": [
+    "2026-02-28",
+    "2026-03-01",
+    "2026-03-08",
+    "2026-03-11",
+    "2026-03-13"
+  ],
+  "validation_groups": [
+    "2026-03-12"
+  ]
+}

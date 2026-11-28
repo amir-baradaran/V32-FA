@@ -1,0 +1,10 @@
+{
+  "model_name": "openai/whisper-medium",
+  "experiment": "experiment_02_lora",
+  "fold": 2,
+  "learning_rate": 5e-05,
+  "max_epochs": 10,
+  "augmentation_factor": 1,
+  "optimizer": "AdamW8bit",
+  "seed": 44
+}

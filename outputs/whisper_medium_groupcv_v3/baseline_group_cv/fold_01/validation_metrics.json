@@ -1,0 +1,12 @@
+{
+  "wer": 639.6802325581396,
+  "cer": 461.1167512690355,
+  "digit_error_rate": 98.50701702000597,
+  "aligned_number_group_accuracy": 0.0,
+  "exact_number_sequence_accuracy": 0.0,
+  "num_samples": 164,
+  "reference_digit_count": 3349,
+  "reference_number_group_count": 676,
+  "loss": 5.444492418591569,
+  "split": "validation_fold_1"
+}

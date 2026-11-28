@@ -1,0 +1,12 @@
+{
+  "wer": 631.9587628865979,
+  "cer": 431.5884476534296,
+  "digit_error_rate": 92.06008583690988,
+  "aligned_number_group_accuracy": 0.0,
+  "exact_number_sequence_accuracy": 0.0,
+  "num_samples": 21,
+  "reference_digit_count": 466,
+  "reference_number_group_count": 94,
+  "loss": 3.9457114991687594,
+  "split": "test_baseline"
+}

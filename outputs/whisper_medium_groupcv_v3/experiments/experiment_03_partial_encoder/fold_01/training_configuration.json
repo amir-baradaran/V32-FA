@@ -1,0 +1,10 @@
+{
+  "model_name": "openai/whisper-medium",
+  "experiment": "experiment_03_partial_encoder",
+  "fold": 1,
+  "learning_rate": 8e-06,
+  "max_epochs": 10,
+  "augmentation_factor": 1,
+  "optimizer": "AdamW8bit",
+  "seed": 43
+}

@@ -1,0 +1,27 @@
+{
+  "selected_experiment": "experiment_02_lora",
+  "selection_primary_metric": "digit_error_rate_mean (lower is better)",
+  "tie_breakers": [
+    "aligned_number_group_accuracy_mean (higher)",
+    "exact_number_sequence_accuracy_mean (higher)",
+    "cer_mean (lower)"
+  ],
+  "selected_summary": {
+    "experiment": "experiment_02_lora",
+    "title": "LoRA on Encoder/Decoder Attention",
+    "folds_completed": 3,
+    "digit_error_rate_mean": 10.026880813828058,
+    "digit_error_rate_std": 3.7635158292717334,
+    "aligned_number_group_accuracy_mean": 47.59635144769114,
+    "aligned_number_group_accuracy_std": 33.99993417399567,
+    "exact_number_sequence_accuracy_mean": 19.204789062816,
+    "exact_number_sequence_accuracy_std": 14.22867759105447,
+    "wer_mean": 53.37301189521518,
+    "wer_std": 34.470365445621766,
+    "cer_mean": 16.580226951173895,
+    "cer_std": 11.168345778263236,
+    "loss_mean": 0.9025226885297138,
+    "loss_std": 0.48490085743554606,
+    "median_best_epoch": 4
+  }
+}

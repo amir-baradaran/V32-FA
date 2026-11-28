@@ -1,0 +1,10 @@
+{
+  "model_name": "openai/whisper-medium",
+  "experiment": "experiment_01_frozen_encoder",
+  "fold": 3,
+  "learning_rate": 1e-05,
+  "max_epochs": 10,
+  "augmentation_factor": 1,
+  "optimizer": "AdamW8bit",
+  "seed": 45
+}

@@ -1,0 +1,36 @@
+{
+  "dataset": {
+    "samples": 315,
+    "recordings": 10,
+    "independent_groups": 7,
+    "labelled_audio_minutes": 127.9825,
+    "mean_clip_seconds": 24.377619047619046,
+    "test_group_id": "2026-03-15",
+    "test_samples": 21,
+    "development_samples": 294
+  },
+  "model": "openai/whisper-medium",
+  "language": "persian",
+  "augmentation": {
+    "enabled": true,
+    "factor": 1,
+    "train_only": true,
+    "persisted_to_drive": false,
+    "methods": [
+      "random gain",
+      "controlled additive noise (SNR)",
+      "mild random band-pass filtering"
+    ]
+  },
+  "cross_validation": {
+    "method": "GroupKFold",
+    "n_splits": 3,
+    "test_group_held_out_before_cv": true,
+    "selection_primary_metric": "Digit Error Rate"
+  },
+  "selected_experiment": "experiment_02_lora",
+  "result_files": [
+    "group_cv_model_comparison.csv",
+    "final_test_comparison.csv"
+  ]
+}

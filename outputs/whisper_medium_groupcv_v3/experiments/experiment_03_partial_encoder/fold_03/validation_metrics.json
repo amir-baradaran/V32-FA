@@ -1,0 +1,34 @@
+{
+  "wer": 44.921875,
+  "cer": 12.051455653351388,
+  "digit_error_rate": 10.55694098088113,
+  "aligned_number_group_accuracy": 54.618473895582326,
+  "exact_number_sequence_accuracy": 23.80952380952381,
+  "num_samples": 63,
+  "reference_digit_count": 1203,
+  "reference_number_group_count": 244,
+  "loss": 0.8396661597348395,
+  "split": "cv_fold_3",
+  "experiment": "experiment_03_partial_encoder",
+  "title": "Partial Encoder Fine-Tuning",
+  "strategy": "partial_encoder",
+  "fold": 3,
+  "best_epoch": 9,
+  "total_parameters": 763857920,
+  "trainable_parameters": 507024384,
+  "trainable_percent": 66.37679216574726,
+  "model_name": "openai/whisper-medium",
+  "train_samples_original": 231,
+  "train_rows_with_augmentation": 462,
+  "validation_samples": 63,
+  "train_groups": [
+    "2026-02-28",
+    "2026-03-12",
+    "2026-03-13"
+  ],
+  "validation_groups": [
+    "2026-03-01",
+    "2026-03-08",
+    "2026-03-11"
+  ]
+}

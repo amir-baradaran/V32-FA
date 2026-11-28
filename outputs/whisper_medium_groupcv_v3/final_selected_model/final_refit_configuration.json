@@ -1,0 +1,14 @@
+{
+  "selected_experiment": "experiment_02_lora",
+  "strategy": "lora",
+  "model_name": "openai/whisper-medium",
+  "final_epochs": 4,
+  "development_samples": 294,
+  "test_group_id": "2026-03-15",
+  "train_rows_with_augmentation": 588,
+  "parameter_statistics": {
+    "total_parameters": 768576512,
+    "trainable_parameters": 4718592,
+    "trainable_percent": 0.6139391363549762
+  }
+}
